@@ -47,7 +47,6 @@ Ongoing Project. Not all endpoints are documented at this point.
 
 Thank you :)
 
-[![Build Status](https://travis-ci.org/FriendlyUser/vuepress-theme-cool-starter.svg?branch=master)](https://travis-ci.org/FriendlyUser/vuepress-theme-cool-starter)
 
 
 
