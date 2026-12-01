@@ -3,7 +3,7 @@ home: true
 actionText: Examples →
 actionLink: /custom-components/
 
-footer: MIT Licensed | Copyright © 2019-present David Li
+footer: © 2022-present Ayo Yissa | Built with vuepress-theme-cool (MIT)
 ---
 
 ## Description 
